@@ -1,0 +1,15 @@
+[project]
+name = "agentic-preferences"
+version = "0.1.0"
+description = "Research framework for Agentic Process Preference Test"
+authors = [{name = "Researcher", email = "research@example.com"}]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7.4"]
+
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
